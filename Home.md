@@ -6,3 +6,10 @@ The main purpose of Admo is currently to supply moderation commands and utilitie
 
 ## Documentation
 (To Be Continued)
+
+## Supporters
+### People who helped me along the way~
+Admo's code is entirely written by me however everything I know I taught myself online and was taught by some random British guy named [Shaun](https://github.com/Shaunwild97) I also got time to time support from [Lars](https://github.com/mrlar) this is **not** a service either of these people provides so please do not ask them for help, they were just kind enough to help me learn and grow! Sorry for bugging you all the time Lars and Shaun~
+I would also like to thank [my amazing girlfriend](https://github.com/iiSnxwySloth) as I couldn't have gotten this far into making this bot without her support and encouragement.
+
+### How you can help me
