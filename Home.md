@@ -8,8 +8,13 @@ The main purpose of Admo is currently to supply moderation commands and utilitie
 (To Be Continued)
 
 ## Supporters
+### How you can support Admo and I
+Adding Admo to your server and spreading the word about Admo are the two best ways you can help! However if you were willing to take support a step further you can **donate** [here!](https://www.patreon.com/join/3239870?)
+
 ### People who helped me along the way~
 Admo's code is entirely written by me however everything I know I taught myself online and was taught by some random British guy named [Shaun](https://github.com/Shaunwild97) I also got time to time support from [Lars](https://github.com/mrlar) this is **not** a service either of these people provides so please do not ask them for help, they were just kind enough to help me learn and grow! Sorry for bugging you all the time Lars and Shaun~
 I would also like to thank [my amazing girlfriend](https://github.com/iiSnxwySloth) as I couldn't have gotten this far into making this bot without her support and encouragement.
 
-### How you can help me
+### Borrowed code / references.
+My eval command was written by [eslachance](http://github.com/eslachance) also known as [Evie Codes](http://github.com/eslachance). The rest of Admo's code is my own.
+
